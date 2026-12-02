@@ -3,6 +3,11 @@
 A modular, layered backend (route → controller → service) for managing community
 events, ticket reservations with seat inventory, and role-based event organization.
 
+## Links
+
+- **Repository:** https://github.com/Fahadd002/Event-Hive.git
+- **Live (Production):** https://eventhive-steel.vercel.app
+
 ## Tech Stack
 
 - Node.js LTS (22.x / 24.x)
